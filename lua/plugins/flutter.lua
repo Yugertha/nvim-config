@@ -37,15 +37,7 @@ return {
       "stevearc/dressing.nvim",
     },
     config = function()
-      require("flutter-tools").setup({
-        ui = { border = "rounded" },
-        decorations = { statusline = { app_version = true, device = true } },
-        lsp = {
-          color = { enabled = true },
-          on_attach = require("lazyvim.util").on_attach,
-          capabilities = require("lazyvim.util").capabilities(),
-        },
-      })
+      require("flutter-tools").setup({})
     end,
   },
 }
